@@ -1,0 +1,16 @@
+[2026-03-08 19:14:24] COMMAND: cd "D:\xampp\htdocs" && python "D:\xampp\htdocs\find_similar_images.py" "D:\xampp\htdocs\user\uploads\search_69adbc7067947.jfif" --json 2>&1
+OUTPUT: C:\Users\kiko\AppData\Roaming\Python\Python314\site-packages\timm\models\_factory.py:138: UserWarning: Mapping deprecated model name convnext_base_in22ft1k to current convnext_base.fb_in22k_ft_in1k.
+  model = create_fn(
+[OK] Model loaded successfully!
+[INFO] Ready to generate 512-dimensional embeddings
+["278821292", "455431833", "201963272", "311284828", "311283217", "311280452", "204848336"]
+
+---
+[2026-03-09 10:14:18] COMMAND: cd "D:\xampp\htdocs" && python "D:\xampp\htdocs\find_similar_images.py" "D:\xampp\htdocs\user\uploads\search_69ae8f5006209.jfif" --json 2>&1
+OUTPUT: C:\Users\kiko\AppData\Roaming\Python\Python314\site-packages\timm\models\_factory.py:138: UserWarning: Mapping deprecated model name convnext_base_in22ft1k to current convnext_base.fb_in22k_ft_in1k.
+  model = create_fn(
+[OK] Model loaded successfully!
+[INFO] Ready to generate 512-dimensional embeddings
+["278821292", "455431833", "201963272", "311284828", "311283217", "311280452", "204848336"]
+
+---
